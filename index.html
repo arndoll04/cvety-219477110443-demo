@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Цветы «Люси» на улице 8 Марта, Люберцы – букеты до полуночи</title>
+<meta name="description" content="Букеты, цветы в коробках и домашние растения в Люберцах, улица 8 Марта, 18к1. Каждый день с 9:00 до полуночи. Заказ в Telegram.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Цветы «Люси» – в Люберцах до полуночи">
+<meta property="og:image" content="assets/ulica.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cf1759'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kurale:wght@400&family=Fira+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root { --v-canvas: #f3eff2; --v-surface: #ffffff; --v-ink: #2b1216; --v-ink-soft: #6b4a50; --v-accent: #cf1759; --v-accent-ink: #ffffff; --v-font-display: "Kurale", Georgia, serif; --v-font-text: "Fira Sans", system-ui, sans-serif; --gut: clamp(18px, 4.5vw, 64px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--v-canvas); color: var(--v-ink); font: 400 1.09rem/1.55 var(--v-font-text); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
+h1, h2 { font-family: var(--v-font-display); font-weight: 400; text-wrap: balance; overflow-wrap: break-word; }
+h1 { font-size: clamp(2.35rem, 4.7vw, 4.4rem); line-height: 1.06; }
+h2 { font-size: clamp(1.9rem, 3.6vw, 3.1rem); line-height: 1.12; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--v-accent); outline-offset: 3px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 24px; border-radius: 8px; background: var(--v-accent); color: var(--v-accent-ink); font-weight: 600; text-decoration: none; text-align: center; }
+.btn.ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* первый экран: слева слова, справа фасад, который живёт по часам */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) min(56vw, 100svh); min-height: 100svh; background: #f6d9dd; color: var(--v-ink); transition: background-color .7s, color .7s; }
+.hero.night { background: #35100f; color: #ffeef1; }
+.hero__text { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 28px clamp(24px, 4vw, 64px) 36px var(--gut); }
+.name { font: 400 1.7rem/1 var(--v-font-display); text-decoration: none; min-height: 44px; display: flex; align-items: center; align-self: start; }
+.say { display: grid; gap: 22px; } .say > p { font-size: 1.16rem; max-width: 30em; }
+.clock { display: grid; gap: 10px; max-width: 480px; }
+.clock label { font-weight: 600; } .clock output { display: block; font-weight: 400; min-height: 3.1em; }
+.clock input { width: 100%; height: 44px; margin: 0; accent-color: var(--v-accent); cursor: pointer; }
+.ends { display: flex; justify-content: space-between; font-size: .98rem; margin-top: -8px; }
+.front { position: relative; overflow: hidden; background: #35100f; min-height: 100%; }
+.front img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+.front .n { opacity: 0; transition: opacity .7s; } .night .front .n { opacity: 1; }
+.front::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 27% 21% at 100% 7%, #35100f 62%, transparent); opacity: 0; transition: opacity .7s; }
+.night .front::after { opacity: 1; }
+
+/* газон из магазина: коробки стоят вплотную */
+.turf { background: #3d6b27; color: #fff; padding-top: clamp(64px, 8vw, 112px); }
+.lead { padding-inline: var(--gut); display: grid; gap: 14px; max-width: calc(44em + var(--gut)); margin-bottom: clamp(28px, 4vw, 48px); }
+.boxes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pick { position: relative; display: block; overflow: hidden; color: #fff; text-decoration: none; }
+.pick img { aspect-ratio: 3 / 4; object-fit: cover; }
+.pick span { position: absolute; left: 0; right: 0; bottom: 0; padding: 56px 18px 16px; background: linear-gradient(transparent, rgb(20 32 12 / .82)); font-weight: 500; line-height: 1.3; }
+.pick:focus-visible { outline-color: #fff; outline-offset: -6px; }
+
+/* букеты в упаковке: крупный и мелкие */
+.wraps { padding: clamp(72px, 9vw, 128px) var(--gut); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 24px); }
+.wraps .txt { grid-column: 1 / 6; align-self: end; display: grid; gap: 16px; padding-bottom: 12px; }
+.wraps .pick { border-radius: 6px; } .wraps .pick span { background: linear-gradient(transparent, rgb(43 18 22 / .82)); }
+.wraps .pick img { height: 100%; }
+.wraps .w1 { grid-column: 6 / 13; } .wraps .w1 img { aspect-ratio: 1 / 1; }
+.wraps .w2 { grid-column: 1 / 5; } .wraps .w3 { grid-column: 5 / 9; } .wraps .w4 { grid-column: 9 / 13; }
+
+.shop { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: var(--v-surface); }
+.shop > img { height: 100%; min-height: 420px; object-fit: cover; }
+.shop > div { padding: clamp(40px, 6vw, 96px) var(--gut) clamp(40px, 6vw, 96px) clamp(24px, 5vw, 80px); display: grid; gap: 20px; align-content: center; }
+.shop cite, .q figcaption { font-style: normal; color: var(--v-ink-soft); }
+
+.revs { padding: clamp(72px, 9vw, 128px) var(--gut); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+.revs > div:first-child { display: grid; gap: 14px; justify-items: start; }
+.qs { display: grid; gap: clamp(32px, 4vw, 52px); } .q { display: grid; gap: 12px; }
+.q blockquote { font-size: 1.16rem; white-space: pre-line; } .q:first-child blockquote { font: 400 clamp(1.35rem, 2.3vw, 1.95rem)/1.35 var(--v-font-display); }
+
+.come { background: #35100f; color: #ffeef1; }
+.come > img { aspect-ratio: 19 / 9; object-fit: cover; }
+.come > div { padding: clamp(44px, 6vw, 84px) var(--gut) clamp(56px, 7vw, 96px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 96px); }
+.come dl { display: grid; gap: 16px; } .come dt { color: #e7b9c0; } .come dd { font-size: 1.2rem; font-weight: 500; }
+.come .left { display: grid; gap: 28px; align-content: start; }
+footer { padding: 26px var(--gut); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; color: var(--v-ink-soft); }
+.dock { display: none; }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero__text { display: contents; }
+  .name { padding: 12px var(--gut) 0; order: 0; }
+  .say { order: 1; padding: 14px var(--gut) 22px; gap: 16px; }
+  .front { order: 2; aspect-ratio: 1 / 1; min-height: 0; }
+  .clock { order: 3; padding: 20px var(--gut) 32px; max-width: none; }
+  .boxes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pick span { padding: 44px 12px 12px; font-size: 1rem; }
+  .wraps .txt { grid-column: 1 / -1; } .wraps .w1 { grid-column: 1 / -1; }
+  .wraps .w2 { grid-column: 1 / 7; } .wraps .w3 { grid-column: 7 / 13; } .wraps .w4 { grid-column: 1 / -1; } .wraps .w4 img { aspect-ratio: 1 / 1; }
+  .shop, .revs, .come > div { grid-template-columns: minmax(0, 1fr); }
+  .shop > img { min-height: 0; aspect-ratio: 4 / 3; } .shop > div { padding-left: var(--gut); }
+  .come > img { aspect-ratio: 4 / 3; object-position: 88% 50%; }
+  footer { padding-bottom: 104px; }
+  .dock { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--v-surface); box-shadow: 0 -1px 0 rgb(43 18 22 / .16); }
+  .dock .btn { padding: 10px 8px; }
+}
+@media (max-width: 420px) { .say .btn { flex: 1 1 100%; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero night" data-hero>
+  <div class="hero__text">
+    <a class="name" href="#top" id="top">Люси</a>
+    <div class="say">
+      <h1>Цветы на улице 8&nbsp;Марта до полуночи</h1>
+      <p>Букеты, цветы в коробках и домашние растения в Люберцах. Зайдите по дороге домой или закажите доставку.</p>
+      <div class="acts"><a class="btn" data-tg="Здравствуйте! Хочу заказать букет." href="https://t.me/lyusicveti21" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="tel:+79852475584">Позвонить</a></div>
+    </div>
+    <div class="clock">
+      <label for="hour">Во сколько вы придёте?<output for="hour" data-out>Магазин работает каждый день с 9:00 до полуночи.</output></label>
+      <input id="hour" type="range" min="8" max="24" step="1" value="21">
+      <div class="ends" aria-hidden="true"><span>8:00</span><span>полночь</span></div>
+    </div>
+  </div>
+  <div class="front">
+    <picture><source media="(max-width: 860px)" srcset="assets/den-tel.webp"><img src="assets/den.webp" alt="Вход в магазин днём: кирпичная стена и розовая вывеска «Цветы Люси»" width="807" height="877"></picture>
+    <picture><source media="(max-width: 860px)" srcset="assets/noch-tel.webp"><img class="n" src="assets/noch.webp" alt="Тот же вход вечером: вывеска светится, у двери шары" width="1200" height="1217"></picture>
+  </div>
+</header>
+
+<main>
+  <section class="turf">
+    <div class="lead"><h2>В коробке, в сумочке, с конфетами</h2><p>Эти композиции собрали в «Люси». Нажмите на любую, и в Telegram откроется сообщение с просьбой собрать похожую.</p></div>
+    <div class="boxes">
+      <a class="pick" data-like="красные розы с эвкалиптом"><img src="assets/t1.webp" alt="" loading="lazy" width="640" height="853"><span>Красные розы с эвкалиптом</span></a>
+      <a class="pick" data-like="коробка-сердце: розы и конфеты"><img src="assets/t2.webp" alt="" loading="lazy" width="640" height="853"><span>Коробка-сердце: розы и конфеты</span></a>
+      <a class="pick" data-like="хризантемы, эустома и роза в розовой коробке"><img src="assets/t3.webp" alt="" loading="lazy" width="640" height="853"><span>Хризантемы, эустома и роза в коробке</span></a>
+      <a class="pick" data-like="сиреневые хризантемы в сумочке"><img src="assets/t4.webp" alt="" loading="lazy" width="560" height="747"><span>Сиреневые хризантемы в сумочке</span></a>
+      <a class="pick" data-like="белая коробка с красными розами и хризантемами"><img src="assets/t5.webp" alt="" loading="lazy" width="560" height="747"><span>Красные розы и белые хризантемы</span></a>
+      <a class="pick" data-like="крупные белые хризантемы в розовой коробке"><img src="assets/t6.webp" alt="" loading="lazy" width="560" height="747"><span>Крупные белые хризантемы в коробке</span></a>
+      <a class="pick" data-like="розы в облаке гипсофилы"><img src="assets/t7.webp" alt="" loading="lazy" width="560" height="747"><span>Розы в облаке гипсофилы</span></a>
+      <a class="pick" data-like="жёлтые хризантемы с кустовой розой"><img src="assets/t8.webp" alt="" loading="lazy" width="560" height="747"><span>Жёлтые хризантемы с кустовой розой</span></a>
+    </div>
+  </section>
+
+  <section class="wraps">
+    <div class="txt"><h2>Букеты в упаковке</h2><p>Выберите готовый или назовите цветы, которые нравятся. Цену на сегодня подскажут в переписке.</p></div>
+    <a class="pick w1" data-like="сиреневый букет с эвкалиптом"><img src="assets/b2.webp" alt="" loading="lazy" width="760" height="1013"><span>Сиреневый букет с эвкалиптом</span></a>
+    <a class="pick w2" data-like="букет с орхидеей и герберой"><img src="assets/b3.webp" alt="" loading="lazy" width="760" height="1013"><span>С орхидеей и герберой</span></a>
+    <a class="pick w3" data-like="ромашки с гипсофилой"><img src="assets/b4.webp" alt="" loading="lazy" width="760" height="1013"><span>Ромашки с гипсофилой</span></a>
+    <a class="pick w4" data-like="букет с лилиями и розовыми хризантемами"><img src="assets/b1.webp" alt="" loading="lazy" width="760" height="1013"><span>С лилиями и розовыми хризантемами</span></a>
+  </section>
+
+  <section class="shop">
+    <img src="assets/zal.webp" alt="Внутри магазина: комнатные растения на белых подставках и холодильник с букетами" loading="lazy" width="1300" height="975">
+    <div><h2>Внутри ещё и растения в горшках</h2>
+      <blockquote>«Букеты все свежие, хорошее обслуживание , много домашних растений . Всем советую»</blockquote><cite>Ирина Аракелян, 22 ноября, Яндекс Карты</cite></div>
+  </section>
+
+  <section class="revs">
+    <div><h2>5,0 на Яндекс Картах</h2><p>88 оценок и 68 отзывов.</p><a href="https://yandex.ru/maps/org/lyusi/219477110443/reviews/" target="_blank" rel="noopener">Читать все отзывы</a></div>
+    <div class="qs">
+      <figure class="q"><blockquote>«Нужен был срочно букет, опаздывала на праздник, за пару минут собрали замечательный букет из цветов которые я выбрала»</blockquote><figcaption>Софья Фурникэ, 31 мая</figcaption></figure>
+      <figure class="q"><blockquote>«Прекрасный магазин цветов. Покупаю цветы только здесь, потому что они всегда свежие и стойкие. Также часто упаковываю подарки. Отличные продавцы, всегда идут навстречу, помогут, подскажут. Однозначная пятерка!»</blockquote><figcaption>Игорь Сараев, 9 декабря</figcaption></figure>
+      <figure class="q"><blockquote>«не первый раз беру цветы в этом магазине,всё как всегда супер😻женщина очень приятная и всегда сориентирует,и цены хорошие»</blockquote><figcaption>Настя Мазикова, 29 сентября</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="come">
+    <img src="assets/ulica.webp" alt="Фасад магазина вечером: два светящихся окна, розовая вывеска и вход с шарами" loading="lazy" width="1700" height="895">
+    <div>
+      <div class="left"><h2>Ищите розовую вывеску на кирпичной стене</h2>
+        <div class="acts"><a class="btn" data-tg="Здравствуйте! Хочу заказать букет." href="https://t.me/lyusicveti21" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="https://yandex.ru/maps/org/lyusi/219477110443/" target="_blank" rel="noopener">Построить маршрут</a></div></div>
+      <dl><div><dt>Адрес</dt><dd>Люберцы, улица 8 Марта, 18, корп. 1</dd></div><div><dt>Часы работы</dt><dd>Каждый день, 9:00–00:00</dd></div><div><dt>Телефон</dt><dd><a href="tel:+79852475584">+7 (985) 247-55-84</a></dd></div></dl>
+    </div>
+  </section>
+</main>
+<footer><span>Цветы «Люси», Люберцы</span><span>Букеты, композиции, растения, доставка</span></footer>
+<nav class="dock" aria-label="Быстрая связь"><a class="btn" data-tg="Здравствуйте! Хочу заказать букет." href="https://t.me/lyusicveti21" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="tel:+79852475584">Позвонить</a></nav>
+<script>
+(function () {
+  var tg = 'https://t.me/lyusicveti21?text=';
+  document.querySelectorAll('[data-tg]').forEach(function (a) { a.href = tg + encodeURIComponent(a.dataset.tg); });
+  document.querySelectorAll('[data-like]').forEach(function (a) {
+    a.href = tg + encodeURIComponent('Здравствуйте! Хочу похожий: ' + a.dataset.like + '. Сколько будет стоить?'); a.target = '_blank'; a.rel = 'noopener';
+  });
+  var hero = document.querySelector('[data-hero]'), r = document.getElementById('hour'), out = document.querySelector('[data-out]');
+  function upd() {
+    var h = +r.value;
+    hero.classList.toggle('night', h >= 19);
+    out.textContent = h < 9 ? 'В 8:00 ещё закрыто. Магазин откроется в 9:00.' : h === 24 ? 'В полночь магазин закрывается, приходите чуть раньше.'
+      : h + ':00 – открыто. ' + (h >= 19 ? 'Вывеска уже светится, до закрытия ещё есть время.' : 'Магазин работает до полуночи.');
+  }
+  r.addEventListener('input', upd); upd();
+})();
+</script>
+</body>
+</html>
